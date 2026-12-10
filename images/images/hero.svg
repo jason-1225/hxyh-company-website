@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460">
+<rect width="720" height="460" fill="#eef2f5"/>
+<g fill="none" stroke="#315c7a" stroke-width="2" opacity=".55"><rect x="185" y="75" width="350" height="235" rx="5"/><rect x="205" y="95" width="310" height="195"/><path d="M150 330h420M235 310v20m250-20v20"/></g>
+<rect x="270" y="145" width="180" height="105" rx="3" fill="#fff" stroke="#315c7a" stroke-width="2"/>
+<text x="360" y="207" font-family="Arial,sans-serif" font-size="32" font-weight="bold" fill="#29445a" text-anchor="middle">IT HARDWARE</text>
+<text x="360" y="380" font-family="Arial,sans-serif" font-size="18" font-weight="bold" letter-spacing="3" fill="#29445a" text-anchor="middle">COMPUTE  •  MEMORY  •  STORAGE</text>
+<text x="360" y="410" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5" fill="#71818e" text-anchor="middle">ILLUSTRATIVE PLACEHOLDER — REPLACE WITH ACTUAL PRODUCT PHOTO</text>
+</svg>
