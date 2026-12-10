@@ -1,0 +1,19 @@
+华讯云航 GitHub Pages 网站模板（简洁企业版）
+
+文件：
+- index.html：网站内容
+- style.css：白底、深蓝、浅灰的企业风格
+- images/：产品分类示意占位图
+
+上传方法：
+1. 解压 ZIP。
+2. 在 GitHub 创建 Public 仓库，例如 hxyh-company-website。
+3. 把本文件夹内的 index.html、style.css、images 文件夹上传到仓库根目录。
+4. Settings → Pages → Deploy from a branch。
+5. Branch 选择 main，目录选择 /(root)，点击 Save。
+6. 等待发布，网址格式为 https://你的用户名.github.io/hxyh-company-website/
+
+发布前：
+- 请把 images 文件夹中的示意图替换为真实、获准公开的产品图片。
+- 不要上传客户资料、供应商报价、采购底价、密码或内部库存表。
+- 确认公司介绍、产品型号和供货能力均准确后再公开。
